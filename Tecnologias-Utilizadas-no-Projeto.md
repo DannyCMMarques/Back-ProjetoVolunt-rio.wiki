@@ -71,3 +71,6 @@ Este documento descreve as tecnologias e ferramentas utilizadas no desenvolvimen
 
 - **H2**: [Documentação oficial](https://www.h2database.com/html/main.html)
 
+![image](https://github.com/user-attachments/assets/f1b4dad6-ecff-408e-a55f-1f95ad7227de)
+
+
