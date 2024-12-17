@@ -40,7 +40,7 @@ Explore nossa [**Wiki**](https://github.com/sylviavitoria/testando/wiki/Requisit
 ---
 
 ## 🚀 Tecnologias Utilizadas
-Veja mais detalhes sobre as **tecnologias utilizadas** acessando a [**Wiki**](wiki).
+Veja mais detalhes sobre as **tecnologias utilizadas** acessando a [**Wiki**](https://github.com/DannyCMMarques/Back-ProjetoVolunt-rio/wiki/Tecnologias-Utilizadas-no-Projeto).
 
 ---
 
