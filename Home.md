@@ -44,10 +44,16 @@ Veja mais detalhes sobre as **tecnologias utilizadas** acessando a [**Wiki**](ht
 
 ---
 
+## 🔄 Fluxo de Usuário  
+Descubra o funcionamento completo do sistema acessando a página de [**Fluxo de Usuário**](https://github.com/DannyCMMarques/Back-ProjetoVolunt-rio/wiki/Hist%C3%B3ria-de-Fluxo).
+
+---
+
 ## 📊 Estrutura do Projeto
 1. **Home Page** – Visão geral do sistema.
 2. **Wiki** – Documentação detalhada.
 3. **Tecnologias** – Ferramentas e frameworks utilizados.
+4. **História de fluxo**
 
 
 
