@@ -8,6 +8,8 @@
 3. **Tecnologias** – Ferramentas e frameworks utilizados.
 4. **História de fluxo**
 
+---
+
 ## ❤️ Tema
 O sistema visa **conectar idosos com voluntários** (jovens e adultos) a fim de combater a **solidão** e o **isolamento social**. A iniciativa busca atender às necessidades dos idosos e promover a cultura do voluntariado.
 
